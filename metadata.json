@@ -1,0 +1,6 @@
+{
+  "name": "CricketVerse88 — Multi-Genre Content Hub",
+  "description": "Rangdari clips, desi entertainment, aur viral videos — CricketVerse88 official multi-genre content hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
